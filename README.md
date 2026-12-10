@@ -1,16 +1,41 @@
-## Hi there 👋
+# Olá! Eu sou Ivaldo da Silva 👋
 
-<!--
-**ivaldo01/ivaldo01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Desenvolvedor Full-Stack
 
-Here are some ideas to get you started:
+Atuo no desenvolvimento de aplicações completas, conectando interfaces modernas com soluções robustas de backend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+- Desenvolvedor Full-Stack
+- Interessado em construir aplicações escaláveis e bem estruturadas
+- Sempre aprendendo novas tecnologias e boas práticas
+- Motivado por desafios que geram soluções reais
+
+## 🛠️ Tecnologias
+
+- **Frontend:** HTML, CSS e JavaScript
+- **Backend:** Tecnologias e APIs
+- **Controle de versão:** Git e GitHub
+- **Fundamentos:** lógica de programação e desenvolvimento web
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ivaldo01&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivaldo01&layout=compact&theme=tokyonight" />
+</div>
+
+## 🌱 Atualmente
+
+- Aprimorando minhas habilidades como desenvolvedor Full-Stack
+- Criando projetos para fortalecer meu portfólio
+- Estudando arquitetura de software e boas práticas
+
+## 📫 Contato
+
+- **Email:** [ivaldodasilva81@gmail.com](mailto:ivaldodasilva81@gmail.com)
+- **GitHub:** [@ivaldo01](https://github.com/ivaldo01)
+
+---
+
+⭐ Obrigado por visitar meu perfil!
